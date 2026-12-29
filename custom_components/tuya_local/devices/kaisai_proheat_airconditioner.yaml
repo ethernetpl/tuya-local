@@ -216,3 +216,11 @@ entities:
         type: boolean
         optional: true
         name: switch
+  - entity: switch
+    translation_key: sound
+    category: config
+    dps:
+      - id: 16
+        type: boolean
+        optional: true
+        name: switch
